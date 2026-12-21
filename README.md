@@ -9,39 +9,41 @@
 
 ## 👋 About me
 
-I'm a **Software Engineer** building **ERP and POS** products with **.NET 8, ASP.NET Core and Angular**.
+I'm a **Software Engineer** building **ERP and POS** products with **Blazor Server, ASP.NET Core and Angular**.
 
 - 🏢 Software Engineer at **Techbusiness** · May 2023 – present
 - 🎓 B.Eng. Computer Engineering, Rajamangala University of Technology Thanyaburi (RMUTT)
 
 ## 💼 What I work on
 
-- **ERP & POS products** on .NET 8 / ASP.NET Core, used by multiple customer businesses
-- **Inventory management** and **FIFO** cost calculation
-- **Background jobs** with Hangfire, such as cost recalculation and recurring jobs
-- **Cross-platform POS** with Angular and Tauri on Windows and Android, connected to EDC for card and QR payments
-- **Sales dashboards** with daily, weekly and monthly analysis, exported to PDF and Excel
-- **File attachments** on Azure Blob Storage and S3-compatible storage
-- **Deployments** to IIS with GitLab CI/CD, from site setup to app pool configuration
+- **ERP BackOffice** with Blazor Server and ASP.NET Core: sales, purchasing and inventory
+- **Sales invoices** for cash and credit: pricing, discounts, tax, deposits and promotions
+- **Inventory**: requisitions, goods receipt, stock counts, stock cards and **FIFO** costing
+- **Document approval workflows**: sequential, amount-based and supervisor approval
+- **POS app** with Angular 18 and PrimeNG: promotions, sales dashboard and bill history
+- **Accounting reports** with Angular and .NET 8, exported to Excel
+- **SQL performance**: tuned 30 accounting report stored procedures, e.g. 13.9 s → 0.9 s
+- **GitLab CI/CD** improvements for deploying the accounting system to IIS
 
 ## 🧰 Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,angular,tauri,tailwind,html,css&perline=9" alt="Languages and front end" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,angular,tailwind,react,nextjs,html,css&perline=10" alt="Languages and front end" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,docker,gitlab,git,visualstudio,vscode&perline=9" alt="Cloud and tools" />
+  <img src="https://skillicons.dev/icons?i=gitlab,git,visualstudio,vscode&perline=10" alt="Tools" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="SQL Server" />
 </p>
 
 | | |
 |---|---|
-| **Languages** | C#, TypeScript, JavaScript |
-| **Back end** | .NET 8, ASP.NET Core Web API, MediatR, EF Core, OData, Hangfire, QuestPDF |
-| **Front end** | Blazor Server, Syncfusion, Angular 18, PrimeNG, Tailwind CSS, Tauri 2 |
-| **Database** | SQL Server |
-| **Architecture** | Clean Architecture, CQRS, RESTful API |
-| **DevOps & tools** | GitLab CI/CD, IIS, Docker, S3 / Azure Blob, Git, Claude Code |
+| **Languages** | C#, TypeScript, JavaScript, SQL |
+| **Back end** | ASP.NET Core (.NET 6/8), MediatR, EF Core, Dapper, OData, FluentValidation |
+| **Front end** | Blazor Server, Syncfusion, DevExpress Reports, Angular 17/18, PrimeNG, Tailwind CSS |
+| **Database** | SQL Server, stored procedures, query tuning |
+| **Architecture** | CQRS, RESTful API |
+| **Tools** | Git, GitLab CI/CD, IIS, Visual Studio, VS Code |
+| **Side projects** | React, Next.js, React Native (Expo) |
 
 ## 🌱 Side projects
 
