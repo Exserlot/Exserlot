@@ -18,7 +18,7 @@ I'm a **Software Engineer** building **ERP and POS** products with **Blazor Serv
 
 - **ERP BackOffice** with Blazor Server and ASP.NET Core: sales, purchasing and inventory
 - **Sales invoices** for cash and credit: pricing, discounts, tax, deposits and promotions
-- **Inventory**: requisitions, goods receipt, stock counts, stock cards and **FIFO** costing
+- **Recipe-based stock deduction**: requisitions and returns for produced items, in both POS and BackOffice
 - **Document approval workflows**: sequential, amount-based and supervisor approval
 - **POS app** with Angular 18 and PrimeNG: promotions, sales dashboard and bill history
 - **Accounting reports** with Angular and .NET 8, exported to Excel
@@ -43,13 +43,13 @@ I'm a **Software Engineer** building **ERP and POS** products with **Blazor Serv
 | **Database** | SQL Server, stored procedures, query tuning |
 | **Architecture** | CQRS, RESTful API |
 | **Tools** | Git, GitLab CI/CD, IIS, Visual Studio, VS Code |
-| **Side projects** | React, Next.js, React Native (Expo) |
+| **Side projects** | React, Next.js, Kotlin (Android) |
 
 ## 🌱 Side projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| [My-Wallet](https://github.com/Exserlot/My-Wallet) | Offline-first personal finance app: wallets, budgets, fixed costs and shopping lists | Expo, React Native, TypeScript |
+| My Wallet New Gen (private, in development) | Android finance app that reads bank transfer slips on the device and backs up to Google Drive | Kotlin, Jetpack Compose |
 | [personal-workout-tracking](https://github.com/Exserlot/personal-workout-tracking) | Plan strength routines, log workouts and review progress | React, TypeScript |
 | [Personal-App](https://github.com/Exserlot/Personal-App) | Daily life manager for income, expenses and to-dos | Next.js, TypeScript |
 
